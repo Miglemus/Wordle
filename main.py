@@ -17,7 +17,7 @@ from core.Benchmark import Benchmark
 class CLI:
     game_mode: Annotated[Literal["solver", "game_solver", "game", "benchmark"], tyro.conf.arg(aliases=["-g"])] = "solver"
     solver: Annotated[Literal["normal", "fast"], tyro.conf.arg(aliases=["-s"])] = "normal"
-    scorer: Annotated[Literal["group", "std", "entropy"], tyro.conf.arg(aliases=["-c"])] = "group"
+    scorer: Annotated[Literal["group", "std", "entropy"], tyro.conf.arg(aliases=["-c"])] = "entropy"
 
 if __name__ == "__main__":
     args = tyro.cli(CLI)

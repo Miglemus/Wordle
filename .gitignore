@@ -4,3 +4,4 @@
 *.egg-info/
 core/solver_accel.c
 core/solver_accel*.so
+.env
